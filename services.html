@@ -3,13 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jakoma Services | Organisations, Home Tech, Property Tech & Assurance</title>
-  <meta name="description" content="Clear Jakoma service routes for organisations, regulated services, assurance teams, homes, families, landlords, hosts and providers.">
+  <title>Jakoma Services | AI Governance, Data Assurance & Practical Technology</title>
+  <meta name="description" content="Jakoma services for AI readiness, AI governance, data assurance, automation, audit support, practical technology and wider implementation support.">
   <link href="https://jakoma.org/services.html" rel="canonical"/>
+  <meta property="og:site_name" content="Jakoma"/>
   <meta property="og:url" content="https://jakoma.org/services.html"/>
-  <meta property="og:title" content="Jakoma Services | Organisations, Home Tech, Property Tech & Assurance"/>
-  <meta property="og:description" content="Clear Jakoma service routes for organisations, regulated services, assurance teams, homes, families, landlords, hosts and providers."/>
+  <meta property="og:title" content="Jakoma Services | AI Governance, Data Assurance & Practical Technology"/>
+  <meta property="og:description" content="AI governance, data assurance and practical technology services for organisations that need evidence, controls, ownership and usable delivery."/>
+  <meta property="og:type" content="website"/>
   <meta property="og:image" content="https://jakoma.org/logo.jpg"/>
+  <meta name="twitter:card" content="summary_large_image"/>
   <style>
     :root {
       --bg: #f7f4ef;
@@ -27,9 +30,7 @@
     }
 
     * { box-sizing: border-box; }
-
     html { scroll-behavior: smooth; }
-
     body {
       margin: 0;
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -37,7 +38,6 @@
       background: var(--bg);
       line-height: 1.55;
     }
-
     a { color: inherit; }
 
     .skip-link {
@@ -50,7 +50,6 @@
       z-index: 20;
       border-radius: 999px;
     }
-
     .skip-link:focus { left: 8px; }
 
     .cookie-note {
@@ -59,7 +58,6 @@
       color: var(--muted);
       font-size: 0.92rem;
     }
-
     .cookie-note .wrap {
       max-width: var(--max);
       margin: 0 auto;
@@ -70,7 +68,6 @@
       justify-content: space-between;
       flex-wrap: wrap;
     }
-
     .cookie-note a { color: var(--brand-dark); font-weight: 700; }
 
     .site-header {
@@ -81,7 +78,6 @@
       border-bottom: 1px solid rgba(223, 216, 206, 0.78);
       backdrop-filter: blur(16px);
     }
-
     .nav {
       max-width: var(--max);
       margin: 0 auto;
@@ -91,7 +87,6 @@
       justify-content: space-between;
       gap: 1.25rem;
     }
-
     .brand {
       display: inline-flex;
       align-items: center;
@@ -102,7 +97,6 @@
       font-size: 1.18rem;
       white-space: nowrap;
     }
-
     .brand-mark {
       width: 34px;
       height: 34px;
@@ -114,7 +108,6 @@
       font-weight: 900;
       box-shadow: 0 8px 20px rgba(49, 92, 70, 0.22);
     }
-
     .nav-links {
       display: flex;
       align-items: center;
@@ -123,18 +116,15 @@
       flex-wrap: wrap;
       font-size: 0.96rem;
     }
-
     .nav-links a {
       text-decoration: none;
       color: var(--muted);
       font-weight: 700;
     }
-
     .nav-links a[aria-current="page"],
     .nav-links a:hover { color: var(--brand-dark); }
 
-    .button,
-    .button-secondary {
+    .button, .button-secondary {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -147,39 +137,32 @@
       line-height: 1.1;
       transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
     }
-
     .button {
       background: var(--brand);
       color: #fff;
       box-shadow: 0 12px 26px rgba(49, 92, 70, 0.2);
     }
-
     .button-secondary {
       background: #fff;
       color: var(--brand-dark);
       border: 1px solid var(--line);
     }
-
-    .button:hover,
-    .button-secondary:hover {
+    .button:hover, .button-secondary:hover {
       transform: translateY(-1px);
       box-shadow: 0 14px 30px rgba(25, 32, 26, 0.14);
     }
 
     main { overflow: hidden; }
-
     .section {
       max-width: var(--max);
       margin: 0 auto;
       padding: 4.2rem 1.2rem;
     }
-
     .hero {
       position: relative;
       padding-top: 5.2rem;
       padding-bottom: 4.8rem;
     }
-
     .hero::before {
       content: "";
       position: absolute;
@@ -190,7 +173,6 @@
       background: radial-gradient(circle, rgba(215, 173, 99, 0.34), rgba(215, 173, 99, 0));
       pointer-events: none;
     }
-
     .eyebrow {
       display: inline-flex;
       align-items: center;
@@ -206,22 +188,18 @@
       letter-spacing: 0.02em;
       text-transform: uppercase;
     }
-
     h1, h2, h3 { line-height: 1.08; letter-spacing: -0.045em; }
-
     h1 {
       max-width: 980px;
       margin: 0;
       font-size: clamp(2.7rem, 7vw, 5.8rem);
     }
-
     .hero p {
       max-width: 790px;
       margin: 1.35rem 0 0;
       color: var(--muted);
       font-size: clamp(1.08rem, 2vw, 1.35rem);
     }
-
     .hero-actions {
       margin-top: 2rem;
       display: flex;
@@ -236,24 +214,21 @@
       align-items: end;
       margin-bottom: 1.8rem;
     }
-
     .section-head h2 {
       margin: 0;
       font-size: clamp(2rem, 4vw, 3.35rem);
     }
-
     .section-head p {
       margin: 0;
       color: var(--muted);
       font-size: 1.06rem;
     }
-
     .grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 1rem;
     }
-
+    .grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .card {
       position: relative;
       min-height: 238px;
@@ -266,27 +241,27 @@
       flex-direction: column;
       gap: 1rem;
     }
-
     .card.featured {
       background: linear-gradient(135deg, #ffffff 0%, #eef4ef 100%);
       border-color: rgba(49, 92, 70, 0.28);
     }
-
-    .card h3 {
-      margin: 0;
-      font-size: 1.32rem;
-    }
-
+    .card h3 { margin: 0; font-size: 1.32rem; }
     .card p { margin: 0; color: var(--muted); }
-
     .card a {
       margin-top: auto;
       color: var(--brand-dark);
       font-weight: 850;
       text-decoration: none;
     }
-
     .card a:hover { text-decoration: underline; }
+
+    .mini-label {
+      color: var(--brand-dark);
+      font-size: 0.82rem;
+      font-weight: 850;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
 
     .panel {
       border: 1px solid var(--line);
@@ -295,19 +270,16 @@
       box-shadow: var(--shadow);
       padding: clamp(1.35rem, 4vw, 2.35rem);
     }
-
     .split {
       display: grid;
       grid-template-columns: minmax(0, 1.1fr) minmax(260px, 0.9fr);
       gap: 2rem;
       align-items: center;
     }
-
     .panel h2 {
       margin: 0 0 0.85rem;
       font-size: clamp(1.8rem, 3vw, 3rem);
     }
-
     .panel p { color: var(--muted); margin: 0 0 1.25rem; }
 
     .tag-list {
@@ -318,7 +290,6 @@
       padding: 0;
       list-style: none;
     }
-
     .tag-list li {
       padding: 0.5rem 0.7rem;
       border-radius: 999px;
@@ -334,14 +305,12 @@
       gap: 1rem;
       margin-top: 1.5rem;
     }
-
     .model {
       padding: 1.15rem;
       border-radius: 18px;
       background: #fff;
       border: 1px solid var(--line);
     }
-
     .model strong { display: block; margin-bottom: 0.35rem; }
     .model span { color: var(--muted); font-size: 0.95rem; }
 
@@ -352,32 +321,20 @@
       color: #fff;
       border: 0;
     }
-
     .cta p {
       max-width: 760px;
       margin: 0.9rem auto 1.5rem;
       color: rgba(255, 255, 255, 0.82);
       font-size: 1.1rem;
     }
-
-    .cta .button {
-      background: #fff;
-      color: var(--brand-dark);
-      box-shadow: none;
-    }
-
-    .cta .button-secondary {
-      background: transparent;
-      color: #fff;
-      border-color: rgba(255, 255, 255, 0.36);
-    }
+    .cta .button { background: #fff; color: var(--brand-dark); box-shadow: none; }
+    .cta .button-secondary { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.36); }
 
     .site-footer {
       background: #111813;
       color: #fff;
       margin-top: 4rem;
     }
-
     .footer-grid {
       max-width: var(--max);
       margin: 0 auto;
@@ -386,21 +343,10 @@
       grid-template-columns: 1.2fr repeat(3, 0.7fr);
       gap: 2rem;
     }
-
-    .site-footer p,
-    .site-footer a { color: rgba(255,255,255,0.72); }
-
-    .site-footer a {
-      display: block;
-      text-decoration: none;
-      margin: 0.38rem 0;
-    }
-
+    .site-footer p, .site-footer a { color: rgba(255,255,255,0.72); }
+    .site-footer a { display: block; text-decoration: none; margin: 0.38rem 0; }
     .site-footer a:hover { color: #fff; }
-
-    .site-footer h3,
-    .site-footer h4 { margin: 0 0 0.85rem; }
-
+    .site-footer h3, .site-footer h4 { margin: 0 0 0.85rem; }
     .copyright {
       border-top: 1px solid rgba(255,255,255,0.12);
       max-width: var(--max);
@@ -411,23 +357,19 @@
     }
 
     @media (max-width: 900px) {
-      .section-head,
-      .split,
-      .footer-grid { grid-template-columns: 1fr; }
-      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .section-head, .split, .footer-grid { grid-template-columns: 1fr; }
+      .grid, .grid.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .models { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .nav { align-items: flex-start; flex-direction: column; }
       .nav-links { justify-content: flex-start; }
     }
 
     @media (max-width: 640px) {
-      .grid,
-      .models { grid-template-columns: 1fr; }
+      .grid, .grid.four, .models { grid-template-columns: 1fr; }
       .section { padding: 3.2rem 1rem; }
       .hero { padding-top: 3.6rem; }
       .nav-links .hide-small { display: none; }
-      .button,
-      .button-secondary { width: 100%; }
+      .button, .button-secondary { width: 100%; }
     }
   </style>
 </head>
@@ -448,13 +390,14 @@
         <span>Jakoma</span>
       </a>
       <div class="nav-links">
+        <a href="index.html">Home</a>
         <a href="services.html" aria-current="page">Services</a>
         <a href="how-we-work.html">How We Work</a>
         <a href="about.html">About</a>
         <a href="case-studies.html">Examples</a>
         <a href="products.html">Toolkits</a>
         <a class="hide-small" href="independent-living-tech.html">Independent Living</a>
-        <a class="button" href="https://tally.so/r/KYLADk?page=services&amp;service=general_proposal&amp;utm_campaign=form_enquiry&amp;utm_content=request_a_proposal&amp;utm_medium=nav&amp;utm_source=jakoma_website&amp;utm_term=not_set">Request a Proposal</a>
+        <a class="button" href="ai-governance-triage.html">AI Triage</a>
       </div>
     </nav>
   </header>
@@ -462,77 +405,105 @@
   <main id="main">
     <section class="section hero" aria-labelledby="page-title">
       <p class="eyebrow">Services</p>
-      <h1 id="page-title">Clear service routes for organisations, homes, families, landlords, hosts and providers.</h1>
-      <p>Choose the route that best matches the problem you need to solve, from safer AI adoption and stronger operational insight to audit, assurance, regulation, inspection, independent living home tech, Smart Stay, rental property technology and supported living reviews.</p>
+      <h1 id="page-title">AI governance, data assurance and practical technology services.</h1>
+      <p>Jakoma helps organisations understand how AI, data and automation are being used, where risk and evidence gaps sit, and what controls, ownership and workflows are needed for safer adoption.</p>
       <div class="hero-actions">
-        <a class="button" href="https://tally.so/r/KYLADk?page=services&amp;service=general_proposal&amp;utm_campaign=form_enquiry&amp;utm_content=request_a_proposal&amp;utm_medium=hero&amp;utm_source=jakoma_website&amp;utm_term=not_set">Request a Proposal</a>
+        <a class="button" href="ai-governance-triage.html">Book AI Governance Triage</a>
         <a class="button-secondary" href="https://tally.so/r/OD8XJM?page=services&amp;service=ai_governance_readiness&amp;utm_campaign=form_enquiry&amp;utm_content=download_the_checklist&amp;utm_medium=hero&amp;utm_source=jakoma_website&amp;utm_term=not_set">Download the Checklist</a>
+        <a class="button-secondary" href="#service-areas">View service areas</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="starting-points">
+      <div class="section-head">
+        <h2 id="starting-points">Practical ways to start.</h2>
+        <p>Start with the route closest to your current need. Jakoma offers focused support for AI readiness, data and analytics, automation, audit and assurance, and practical technology implementation.</p>
+      </div>
+      <div class="grid">
+        <article class="card featured">
+          <span class="mini-label">Recommended first step</span>
+          <h3>AI Governance Triage</h3>
+          <p>A focused review of current AI use, risks, controls, ownership and practical next steps.</p>
+          <a href="ai-governance-triage.html">View AI Governance Triage</a>
+        </article>
+        <article class="card featured">
+          <span class="mini-label">Deeper readiness support</span>
+          <h3>AI Governance Sprint</h3>
+          <p>A timeboxed sprint to map use cases, evidence, controls, decision rights and a practical adoption plan.</p>
+          <a href="ai-governance-readiness-sprint.html">View AI Governance Sprint</a>
+        </article>
+        <article class="card featured">
+          <span class="mini-label">Ongoing support</span>
+          <h3>Fractional AI &amp; Data Leadership</h3>
+          <p>Senior support for governance cadence, data assurance, delivery rhythm and accountable implementation.</p>
+          <a href="fractional-ai-data-transformation-leadership.html">View fractional support</a>
+        </article>
       </div>
     </section>
 
     <section class="section" aria-labelledby="service-areas">
       <div class="section-head">
         <h2 id="service-areas">Service areas</h2>
-        <p>Jakoma works across strategy, delivery, assurance, analytics, automation and implementation in a joined-up way, so clients can start with the problem rather than guess the right label. This includes regulated, inspected and high-accountability environments where better data, evidence, modelling and workflow design can improve decisions.</p>
+        <p>Each service area is designed to produce practical outputs: clearer decisions, better evidence, usable controls, improved workflows and implementation steps that teams can act on.</p>
       </div>
 
       <div class="grid">
-        <article class="card">
+        <article class="card featured">
           <h3>AI &amp; Governance</h3>
-          <p>Safe AI adoption, governance operating models, policies, controls, registers, DPIA support, and decision routes.</p>
-          <a href="ai-governance.html">Open page</a>
+          <p>Safe AI adoption, governance operating models, policies, controls, registers, DPIA support, assurance routes and decision ownership.</p>
+          <a href="ai-governance.html">Open AI &amp; Governance</a>
         </article>
 
-        <article class="card featured">
+        <article class="card">
           <h3>Data &amp; Analytics</h3>
-          <p>BI, reporting, analytics design, data strategy, data quality, dashboards, risk modelling, service intelligence and data science-led insight where appropriate.</p>
-          <a href="data-analytics.html">Open page</a>
+          <p>BI, reporting, analytics design, data quality, dashboards, risk modelling, service intelligence and data science-led insight where appropriate.</p>
+          <a href="data-analytics.html">Open Data &amp; Analytics</a>
         </article>
 
         <article class="card">
           <h3>Apps &amp; Automation</h3>
-          <p>Internal tools, prototypes, automation, copilots, workflow improvement, and digital product support.</p>
-          <a href="apps-automation.html">Open page</a>
+          <p>Internal tools, prototypes, automation, copilots, workflow improvement and digital product support.</p>
+          <a href="apps-automation.html">Open Apps &amp; Automation</a>
         </article>
 
         <article class="card">
           <h3>Strategy &amp; Transformation</h3>
-          <p>Leadership support, change management, operating models, service redesign, workforce capability, and implementation planning.</p>
-          <a href="strategy-transformation.html">Open page</a>
+          <p>Leadership support, change management, operating models, service redesign, workforce capability and implementation planning.</p>
+          <a href="strategy-transformation.html">Open Strategy &amp; Transformation</a>
         </article>
 
         <article class="card featured">
           <h3>Audit &amp; Assurance</h3>
-          <p>Evidence packs, control narratives, audit recommendation support, assurance dashboards, risk insight, AI/data controls and practical translation between delivery, scrutiny and improvement.</p>
-          <a href="audit-assurance.html">Open page</a>
+          <p>Evidence packs, control narratives, audit recommendation support, assurance dashboards, risk insight and AI/data control support.</p>
+          <a href="audit-assurance.html">Open Audit &amp; Assurance</a>
         </article>
 
         <article class="card">
           <h3>Independent Living</h3>
-          <p>Practical home technology setup for safer, more confident living at home - including families, people living alone, rental properties and supported living settings.</p>
-          <a href="independent-living-tech.html">Open Independent Living page</a>
+          <p>Practical home technology setup for safer, more confident living at home, including families, people living alone and supported settings.</p>
+          <a href="independent-living-tech.html">Open Independent Living</a>
         </article>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="independent-living">
+    <section class="section" aria-labelledby="evidence-title">
       <div class="panel split">
         <div>
-          <p class="eyebrow">Jakoma Independent Living</p>
-          <h2 id="independent-living">Safer, more confident living at home.</h2>
-          <p>A distinct Jakoma service line for older relatives, people living alone, rental homes, post-hospital setup and supported living settings.</p>
+          <p class="eyebrow">AI readiness and assurance</p>
+          <h2 id="evidence-title">Governance that can be evidenced in practice.</h2>
+          <p>For AI adoption to be trusted, organisations need more than a policy. They need to know what tools are being used, what data is in scope, who owns decisions, what controls exist and what evidence can be shown if clients, leaders or regulators ask.</p>
           <div class="hero-actions">
-            <a class="button" href="independent-living-tech.html">View Independent Living options</a>
-            <a class="button-secondary" href="https://wa.me/447793497535?page=services&amp;service=independent_living&amp;text=Hi+Jakoma+-+I+would+like+to+ask+about+Independent+Living+or+home+technology+support.+Source%3A+jakoma_website%2C+page%3A+services.html%2C+service%3A+independent_living.&amp;utm_campaign=independent_living_enquiry&amp;utm_content=homepage_whatsapp&amp;utm_medium=whatsapp&amp;utm_source=jakoma_website&amp;utm_term=not_set">WhatsApp</a>
-            <a class="button-secondary" href="https://tally.so/r/yP05lg?page=services&amp;service=home_tech&amp;utm_campaign=independent_living_enquiry&amp;utm_content=homepage_independent_living_enquiry&amp;utm_medium=section&amp;utm_source=jakoma_website&amp;utm_term=not_set">Send Home Tech Enquiry</a>
+            <a class="button" href="ai-governance-triage.html">View AI Governance Triage</a>
+            <a class="button-secondary" href="products.html">AI readiness checklist</a>
           </div>
         </div>
-        <ul class="tag-list" aria-label="Independent Living examples">
-          <li>Older relatives</li>
-          <li>People living alone</li>
-          <li>Rental property safety tech</li>
-          <li>Supported living reviews</li>
-          <li>Post-hospital setup</li>
+        <ul class="tag-list" aria-label="AI readiness examples">
+          <li>Current AI use</li>
+          <li>Access and ownership</li>
+          <li>Registers and evidence</li>
+          <li>Controls and risks</li>
+          <li>DPIA support</li>
+          <li>30-day action plan</li>
         </ul>
       </div>
     </section>
@@ -540,43 +511,44 @@
     <section class="section" aria-labelledby="audit-assurance">
       <div class="panel split">
         <div>
-          <p class="eyebrow">Audit, assurance, regulation and scrutiny</p>
-          <h2 id="audit-assurance">For regulators, inspectorates and assurance teams.</h2>
-          <p>Jakoma supports organisations that inspect, regulate, commission, audit or assure complex services. We help turn fragmented operational data into clearer evidence, risk insight, dashboards, control narratives, workflow automation and practical recommendations that support better scrutiny, decision-making and improvement.</p>
+          <p class="eyebrow">Audit, assurance and scrutiny</p>
+          <h2 id="audit-assurance">Clearer evidence for complex decisions.</h2>
+          <p>Jakoma supports teams that need to turn fragmented operational information into clearer evidence, risk insight, dashboards, control narratives and practical recommendations for improvement.</p>
           <div class="hero-actions">
-            <a class="button" href="audit-assurance.html">View Audit &amp; Assurance page</a>
+            <a class="button" href="audit-assurance.html">View Audit &amp; Assurance</a>
             <a class="button-secondary" href="data-analytics.html">Explore data &amp; analytics</a>
           </div>
         </div>
         <ul class="tag-list" aria-label="Audit and assurance support examples">
           <li>Risk insight</li>
           <li>Evidence packs</li>
-          <li>Inspection intelligence</li>
           <li>Assurance dashboards</li>
           <li>Control narratives</li>
           <li>Workflow automation</li>
+          <li>Practical recommendations</li>
         </ul>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="smart-stay">
+    <section class="section" aria-labelledby="practical-tech">
       <div class="panel split">
         <div>
-          <p class="eyebrow">Jakoma Smart Stay</p>
-          <h2 id="smart-stay">Short-term rental tech setup.</h2>
-          <p>Smart access, guest Wi-Fi, QR welcome guides, heating controls, leak sensors and practical host handover for Airbnb, serviced accommodation and short-term rental properties.</p>
+          <p class="eyebrow">Practical technology support</p>
+          <h2 id="practical-tech">Home, supported living and property technology.</h2>
+          <p>Jakoma also supports practical technology setup where safety, usability, privacy and handover matter, including Independent Living, supported living reviews, rental property technology and Smart Stay setup.</p>
           <div class="hero-actions">
-            <a class="button" href="short-term-rental-tech-setup.html">Explore Smart Stay</a>
-            <a class="button-secondary" href="https://tally.so/r/zEOZEj?page=services&amp;service=smart_stay&amp;utm_campaign=smart_stay_enquiry&amp;utm_content=request_setup&amp;utm_medium=section&amp;utm_source=jakoma_website&amp;utm_term=not_set">Request setup</a>
+            <a class="button-secondary" href="independent-living-tech.html">Independent Living</a>
+            <a class="button-secondary" href="short-term-rental-tech-setup.html">Smart Stay</a>
+            <a class="button-secondary" href="rental-property-safety-tech.html">Rental property tech</a>
           </div>
         </div>
-        <ul class="tag-list" aria-label="Smart Stay examples">
-          <li>Smart access</li>
-          <li>Guest Wi-Fi</li>
-          <li>QR welcome guides</li>
-          <li>Heating controls</li>
-          <li>Leak sensors</li>
-          <li>Host handover</li>
+        <ul class="tag-list" aria-label="Practical technology examples">
+          <li>Older relatives</li>
+          <li>People living alone</li>
+          <li>Supported living reviews</li>
+          <li>Post-hospital setup</li>
+          <li>Rental property safety</li>
+          <li>Short-term rental setup</li>
         </ul>
       </div>
     </section>
@@ -587,10 +559,10 @@
         <p>Flexible routes for different levels of urgency, assurance and implementation support.</p>
       </div>
       <div class="models">
-        <div class="model"><strong>Timeboxed sprints</strong><span>For clarity, momentum and defined outputs.</span></div>
-        <div class="model"><strong>Fractional retainers</strong><span>For senior ongoing support and governance cadence.</span></div>
-        <div class="model"><strong>Prototype sprints</strong><span>For fast testing, pilots and business-case evidence.</span></div>
-        <div class="model"><strong>Toolkits and learning</strong><span>For self-service readiness and buyer confidence.</span></div>
+        <div class="model"><strong>Checklist</strong><span>For self-service readiness and buyer confidence.</span></div>
+        <div class="model"><strong>Triage</strong><span>For fast clarity on risks, gaps, evidence and next steps.</span></div>
+        <div class="model"><strong>Sprint</strong><span>For defined outputs, implementation planning and governance rhythm.</span></div>
+        <div class="model"><strong>Fractional support</strong><span>For senior ongoing support and delivery cadence.</span></div>
       </div>
       <div class="hero-actions">
         <a class="button-secondary" href="consulting.html">View engagement models</a>
@@ -599,72 +571,47 @@
 
     <section class="section" aria-labelledby="final-cta">
       <div class="panel cta">
-        <h2 id="final-cta">Choose the right route, then move with confidence.</h2>
-        <p>Start with the problem you need to solve. Jakoma can help shape the right engagement across advice, assurance, implementation and practical delivery.</p>
+        <h2 id="final-cta">Choose the route that fits the problem in front of you.</h2>
+        <p>Start with AI Governance Triage, download the checklist, or request a proposal if the work needs a broader scope.</p>
         <div class="hero-actions" style="justify-content:center">
-          <a class="button" href="https://tally.so/r/KYLADk?page=services&amp;service=general_proposal&amp;utm_campaign=form_enquiry&amp;utm_content=request_a_proposal&amp;utm_medium=section&amp;utm_source=jakoma_website&amp;utm_term=not_set">Request a Proposal</a>
-          <a class="button-secondary" href="about.html">Read about Jakoma</a>
-          <a class="button-secondary" href="independent-living-tech.html">Independent Living service</a>
+          <a class="button" href="ai-governance-triage.html">Book AI Governance Triage</a>
+          <a class="button-secondary" href="https://tally.so/r/OD8XJM?page=services&amp;service=ai_governance_readiness&amp;utm_campaign=form_enquiry&amp;utm_content=download_the_checklist&amp;utm_medium=section&amp;utm_source=jakoma_website&amp;utm_term=not_set">Download the Checklist</a>
+          <a class="button-secondary" href="https://tally.so/r/KYLADk?page=services&amp;service=general_proposal&amp;utm_campaign=form_enquiry&amp;utm_content=request_a_proposal&amp;utm_medium=section&amp;utm_source=jakoma_website&amp;utm_term=not_set">Request a Proposal</a>
         </div>
       </div>
     </section>
-  
-<section class="section section-muted" aria-labelledby="practical-start-title">
-  <div class="container">
-    <p class="eyebrow">Practical ways to start</p>
-    <h2 id="practical-start-title">Start with the smallest useful next step.</h2>
-    <div class="grid cards three">
-      <article class="card">
-        <h3>AI Governance Triage</h3>
-        <p>A focused £950 review of current AI use, risks, minimum controls and practical next steps.</p>
-        <a class="text-link" href="ai-governance-triage.html">Request AI Governance Triage</a>
-      </article>
-      <article class="card">
-        <h3>Home Tech Assessment</h3>
-        <p>A £149 practical review for families, homeowners or supported living settings that need simpler, more useful technology at home.</p>
-        <a class="text-link" href="independent-living-tech.html">View Home Tech options</a>
-      </article>
-      <article class="card">
-        <h3>Repurly Founder Pilot</h3>
-        <p>A guided pilot for consultants and B2B operators who want a more consistent LinkedIn-led growth workflow.</p>
-        <a class="text-link" href="repurly-growth-os.html">Explore Repurly</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-</main>
+  </main>
 
   <footer class="site-footer">
     <div class="footer-grid">
       <div>
         <h3>Jakoma</h3>
-        <p>Jakoma is a founder-led consultancy and product studio for practical technology, governance, automation, independent living, property technology and digital products.</p>
+        <p>Jakoma is a founder-led consultancy and product studio for AI readiness, governance, data assurance, automation and practical technology services.</p>
         <p><a href="mailto:support@jakoma.org">support@jakoma.org</a></p>
         <a href="https://www.linkedin.com/company/jakoma/">LinkedIn</a>
       </div>
       <div>
         <h4>Explore</h4>
+        <a href="index.html">Home</a>
         <a href="services.html">Services</a>
         <a href="how-we-work.html">How We Work</a>
-        <a href="independent-living-tech.html">Independent Living</a>
-        <a href="audit-assurance.html">For Audit &amp; Assurance</a>
+        <a href="about.html">About</a>
         <a href="case-studies.html">Examples</a>
       </div>
       <div>
-        <h4>Legal</h4>
-        <a href="policy.html">Privacy</a>
-        <a href="terms.html">Customer Terms</a>
-        <a href="cookies.html">Cookies</a>
+        <h4>AI &amp; Governance</h4>
+        <a href="ai-governance.html">AI &amp; Governance</a>
+        <a href="ai-governance-triage.html">AI Governance Triage</a>
+        <a href="ai-governance-readiness-sprint.html">AI Governance Sprint</a>
+        <a href="fractional-ai-data-transformation-leadership.html">Fractional Leadership</a>
       </div>
       <div>
-        <h4>Independent Living</h4>
-        <a href="independent-living-tech.html">Overview</a>
+        <h4>Practical technology</h4>
+        <a href="independent-living-tech.html">Independent Living</a>
         <a href="short-term-rental-tech-setup.html">Smart Stay</a>
-        <a href="technology-for-older-relatives.html">Older relatives</a>
-        <a href="technology-for-people-living-alone.html">People living alone</a>
-        <a href="rental-property-safety-tech.html">Rental property safety tech</a>
+        <a href="rental-property-safety-tech.html">Rental property tech</a>
         <a href="supported-living-technology.html">Supported living reviews</a>
+        <a href="products.html">Toolkits</a>
       </div>
     </div>
     <div class="copyright">© 2025–2026 Jakoma. All rights reserved.</div>
